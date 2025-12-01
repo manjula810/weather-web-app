@@ -1,0 +1,250 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Cedarville+Cursive&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.main__container {
+  padding: 0 20px;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+}
+.weather--default {
+  background: #f0f0f0;
+  background: linear-gradient(
+    166deg,
+    rgba(240, 240, 240, 1) 5%,
+    rgba(87, 199, 162, 1) 57%,
+    rgba(255, 144, 18, 1) 100%
+  );
+
+  color: #074265;
+}
+
+.weather--sunny {
+  color: #074265;
+  background: linear-gradient(
+    166deg,
+    rgba(255, 208, 0, 1) 49%,
+    rgba(255, 136, 0, 1) 88%
+  );
+}
+
+.weather--mist {
+  color: #fff;
+  background: linear-gradient(
+    147deg,
+    rgba(2, 0, 36, 1) 0%,
+    rgba(122, 122, 122, 1) 44%,
+    rgba(0, 0, 0, 1) 100%
+  );
+}
+
+.weather--rain--thunder {
+  background: linear-gradient(
+    223deg,
+    rgba(0, 0, 0, 1) 7%,
+    rgba(0, 130, 186, 1) 46%,
+    rgba(35, 35, 94, 1) 100%,
+    rgba(240, 216, 216, 1) 86%
+  );
+  color: #fff;
+}
+.weather--partlycloudy {
+  background: linear-gradient(
+    0deg,
+    rgba(0, 181, 184, 1) 0%,
+    rgba(247, 208, 124, 1) 100%
+  );
+  color: #074265;
+}
+
+.card_ .title i {
+  font-size: 20px;
+}
+.input__container {
+  width: 400px;
+  height: 40px;
+  margin: 50px 0;
+  background-color: transparent;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff;
+  /* flex-direction: column; */
+  /* gap: 20px; */
+  border-radius: 30px;
+  border: none;
+  outline: none;
+}
+input {
+  background-color: transparent;
+  width: 70%;
+  padding: 10px 10px;
+  font-size: 16px;
+  outline: none;
+  border: none;
+}
+.btn {
+  border-radius: 30px;
+  color: white;
+  background-color: #4b8cb2;
+  width: 30%;
+  height: 100%;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+.btn:hover {
+  background-color: #26546f;
+}
+.weather__container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 100px 300px 100px;
+  padding: 20px 30px;
+  width: 400px;
+  height: 100%;
+  border-radius: 10px;
+  font-size: 20px;
+  /* color: #074265; */
+  text-align: center;
+  background-color: transparent;
+}
+
+.card__wrapper {
+  width: 400px;
+  height: 100%;
+  transition: all 0.4s ease;
+}
+
+.date {
+   opacity: 0;
+  grid-column: span 2;
+  justify-self: flex-end;
+  animation:slide-down 1.2s ease 0s 1 forwards;
+}
+@keyframes slide-down{
+  0%{
+    opacity:0;
+    transform: translateY(-150px);
+  }
+  100%{
+    opacity: 1;
+    transform: translateX(0);
+  }
+  
+}
+.temp__container {
+  opacity: 0;
+  text-align: center;
+  padding-top: 10px;
+  animation:slide-right1 1s ease 1s 1 forwards;
+}
+@keyframes slide-right1{
+  0%{
+    opacity:0;
+    transform: translateX(-50px);
+  }
+  100%{
+    opacity: 1;
+    transform: translateX(0);
+  }
+  
+}
+
+.emoji{
+  opacity: 0;
+  animation:slide-right2 1s ease 1s 1 forwards;
+}
+
+@keyframes slide-right2 {
+  0%{
+    opacity:0;
+    transform: translateX(50px);
+  }
+  100%{
+    opacity: 1;
+    transform: translateX(0);
+  }
+  
+}
+
+
+.data-time__container {
+  /* display: grid; */
+  grid-column: span 2;
+}
+.place {
+  opacity: 0;
+  float: left;
+  font-size: 20px;
+  font-weight: 500;
+   animation:slide-right3 1s ease 2s 1 forwards;
+}
+@keyframes slide-right3 {
+  0%{
+    opacity:0;
+    transform: translateX(-50px);
+  }
+  100%{
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.time {
+  opacity: 0;
+  float: right;
+  font-size: 16px;
+  animation:slide-right4 1s ease 2s 1 forwards;
+}
+
+@keyframes slide-right4 {
+  0%{
+    opacity:0;
+    transform: translateX(50px);
+  }
+  100%{
+    opacity: 1;
+    transform: translateX(0);
+  }
+  
+}
+
+
+
+
+
+
+
+
+
+
+.title {
+  padding-top: 10px;
+  text-align: center;
+  color: #074265;
+}
+@media all and (max-width: 1000px) {
+  .main__container {
+    padding: 0 20px;
+  }
+  .input__container {
+    width: 350px;
+    height: 40px;
+    margin: 20px 20px;
+  }
+  .card__wrapper {
+    margin-bottom: 30px;
+  }
+}
